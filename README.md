@@ -1,72 +1,47 @@
-# Final-Project
+# AI Data Center Power Use vs. Industry Growth
 
-This repo serves as a template for how to structure your final project and submissions. 
+**Author:** Advait Kataria · DATA 3101, Fall 2026
 
-The repository works in two ways:
+This project asks: **as AI data centres used more power after 2022, did Canadian industries that use a lot of AI grow faster than industries that use little AI?**
 
-1) Templates for project submissions can be found here at each stage.
-2) The directories for data and AI logs are set up so that they can also be updated within your git repo.
+## Results
 
+![GDP growth by AI use (top) and estimated electricity used by AI data centres (bottom), 2016 to 2026](images/gdp_vs_ai_datacenter_power.png)
 
-### How to set up your Final Project repository
+AI data centre electricity rose from about 0.4 TWh in 2022 to 34 TWh in 2025. High-AI industries grew faster than low-AI industries after 2022, but by about the same margin as before the pandemic. So this data shows no clear sign that the AI boom boosted their growth.
 
-When you are presenting your project to your peers for testing the code, or potentially using it as a reference for future work / school opportunities, you probably won't want others to have to sift through all the other practice code you've been developing through this term!
+**Limits:** This shows patterns, not cause and effect. Only a few years have passed since 2022, AI use was measured once (2026), electricity is estimated from power capacity, the data centres are mostly in the US, and 2026 is a partial year.
 
-Because of that, this repository has been set up as a template. That means that you are going to be creating a new repository for your final project within the DATA3101 organization. Here's the instructions:
+## How to run it
 
-1) Navigate to the Final-Project repository in the Data3101 Organization
-2) To the right of the "Star" button above the file list, there's a new button titled `Use this template`. Click 'Create a New Repository`. This will take you to a new window.
-3) Select 'DATA3101-2026` as the repository owner
-4) Type in your repository name with the format as *Final-Project-FirstName-LastName* (replacing the names with your name).
-5) Choose repository visibility. If you want this to be moved to your personal GitHub profile later (making sure that you control how it exists past the class end date), make sure it is visible as `public` so that you can bring it out of our class' organization page.
-6) Click `Create repository from template`
+1. Download or clone this repository.
+2. Open `Final-Project-Advait-Kataria.Rproj` in RStudio.
+3. Install the packages if needed: `install.packages(c("tidyverse", "cowplot"))`
+4. Open `script/clean_data_script.R` and click **Source**. This makes `data/clean/industry_gdp_ai_power_by_year.csv`.
+5. Open `script/data_visualization_script.R` and click **Source**. This makes the graph in `images/`.
 
-Voila! You now have created a second repository in this class.
+## Folders
 
-Later on, you will have to clone your new repo to your local computer, so that you can update your work and push it back up to GitHub. As a refresher, I'll add in the cloning instructions into this README. But before we walk through that, let's make sure your computer will be set up so that it's really clear for you what you are working on each time you open R.
+- `data/raw/`: raw data, unchanged, one folder per source
+- `data/clean/`: the cleaned data
+- `script/`: the cleaning and graph scripts
+- `images/`: the graph
+- `data_dictionary.md`: what each column in the cleaned data means
+- `DataAuditTemplate.md`: the Part 2 data audit
+- `log/AI-log.md`: how AI was used
 
-### Reducing git commit confusion
+## Ethics statement
 
-Here's a couple tips for how to not confuse future commits between assignments, live coding sessions, and your final project:
+The data doesn't describe any individual people, and all three sources are open data. This project only counts electricity, not other costs like water use or effects on nearby communities, and the electricity numbers are estimates. Please don't use the results without their limits. If you reuse the data, credit Epoch AI and Statistics Canada. The code is under the MIT licence and the cleaned data under CC BY 4.0.
 
-- When you clone your new repo to your computer, DO NOT save it within the `.RProj` folder you are using for your class repo.
-- Instead, clone it to the parent directory above the repo. Here's a picture to show what I've done in my example.
+## Use of AI
 
-![Image showing where you might want to save your repository to avoid confusion.](./images/RepoOrganization.png)
+I used Claude (Anthropic) to help write the scripts, and visualize the data. I reviewed all of it. See `log/AI-log.md`.
 
-The image above shows how I've organized my files in the folder I use to keep track of all things DATA3101.
+## Data sources
 
-- The DATA3101 folder on the left keeps me organized with the class I'm teaching
-- Inside, you can see the admin folder I've been using to keep track of things in the class
-  - For example: my Assignment-Docs folder is connected to the Assignment-Docs you've referenced before for previous assignments in our GitHub organization!
-  - The actual scripts and other things I do in this class have been saved in the `Code` subfolder instead
-- In `Code/` you can see where I've created two coding repositories. 
-    - `R_Project_3101` is what I used to test initial cloning or forking problems people may have had in Assignments 1 & 3. I also save my live coding things in there, but keep this repo local so that I don't confuse course development with what we do together
-    - `Final-Project` is the folder that I used to create the repo template for **your** final projects!
-    - Each of the two subfolders within `Code` (`R_Project_3101` and `Final-Project`) were initially cloned from GitHub. 
+- **Epoch AI, AI data centers:** estimated power capacity of 96 large AI data centres over time, from satellite images and public documents. Downloaded November 5, 2026 from [epoch.ai](https://epoch.ai/data/ai-data-centers). CC BY 4.0.
+- **Statistics Canada Table 36-10-0434-01:** monthly GDP for each industry in Canada. Downloaded as a full-table CSV from the [table page](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610043401). Statistics Canada Open Licence.
+- **Statistics Canada Table 33-10-1167-01:** percentage of businesses in each industry that used AI in 2026. Downloaded as a full-table CSV from the [table page](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701) on November 5, 2026. Statistics Canada Open Licence.
 
-You don't have to organize your course documents in exactly the same way I have been, if you have your own system that's fine! Here is how you can reduce confusion though for future coding sessions and project development.
-
-1. Once you've cloned your new Final Project repository to your computer, open a new RStudio session
-2. Select `File > New Project`
-3. Click `Use Existing Directory` in the New Project window
-
-You now have a new RProject that should work the same as your existing Project.
-
-#### Housekeeping Tips
-
-Whenever you are starting a new coding session, make sure you have opened the RProject you intend to work on. For instance, don't expect your live coding to update and commit cleanly in your original class repository if you were updating it in your Final Project repository!
-
-Always save your file, and commit it when you are ending a coding or writing session.
-
-Push your commits often! If you make mistakes (we're all human, it happens), this means you can see exactly where you may have accidently saved a file in the wrong folder.
-
-
-
-
-
-
-
-
-
-
+**How they connect:** The two StatCan tables are joined on industry code, because some industry names don't match. Industries missing from the AI survey were left out. All three sources were turned into yearly values and joined on year. Epoch's data centers are mostly in the US, while the other two sources are for Canada.
