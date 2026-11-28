@@ -1,0 +1,177 @@
+year,period,naics_code,industry,ai_use_pct,ai_use_quality,ai_group,gdp_chained_millions,gdp_months,gdp_index_2019,dc_snapshot_date,dc_sites_operating,dc_power_mw_yearend,dc_power_mw_avg,dc_energy_twh_est,dc_energy_twh_low,dc_energy_twh_high
+2016,before,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,39549,12,95.92,NA,NA,NA,NA,NA,NA,NA
+2016,before,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,95738.2,12,88.23,NA,NA,NA,NA,NA,NA,NA
+2016,before,23,Construction,9.2,A,low,145843.9,12,92.95,NA,NA,NA,NA,NA,NA,NA
+2016,before,31-33,Manufacturing,13.1,B,middle,203356.8,12,95.2,NA,NA,NA,NA,NA,NA,NA
+2016,before,41,Wholesale trade,7.9,A,low,101946.8,12,90.37,NA,NA,NA,NA,NA,NA,NA
+2016,before,44-45,Retail trade,19.2,B,middle,99661,12,92.97,NA,NA,NA,NA,NA,NA,NA
+2016,before,48-49,Transportation and warehousing,9.8,A,low,87281.8,12,89.65,NA,NA,NA,NA,NA,NA,NA
+2016,before,51,Information and cultural industries,42.3,B,high,59857.2,12,86.9,NA,NA,NA,NA,NA,NA,NA
+2016,before,52,Finance and insurance,40.4,C,high,125966.7,12,88.71,NA,NA,NA,NA,NA,NA,NA
+2016,before,53,Real estate and rental and leasing,18.7,B,middle,250855.2,12,92.36,NA,NA,NA,NA,NA,NA,NA
+2016,before,54,"Professional, scientific and technical services",32.4,B,high,116017.9,12,88.54,NA,NA,NA,NA,NA,NA,NA
+2016,before,56,"Administrative and support, waste management and remediation services",12.2,A,middle,56912.8,12,96.78,NA,NA,NA,NA,NA,NA,NA
+2016,before,62,Health care and social assistance,30,B,high,146578.1,12,93.69,NA,NA,NA,NA,NA,NA,NA
+2016,before,71,"Arts, entertainment and recreation",25.3,B,middle,14843.8,12,88.81,NA,NA,NA,NA,NA,NA,NA
+2016,before,72,Accommodation and food services,12.7,B,middle,45421.9,12,93.55,NA,NA,NA,NA,NA,NA,NA
+2016,before,81,Other services (except public administration),17.2,B,middle,39401.9,12,94.51,NA,NA,NA,NA,NA,NA,NA
+2017,before,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,40458.2,12,98.13,NA,NA,NA,NA,NA,NA,NA
+2017,before,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,104849.9,12,96.63,NA,NA,NA,NA,NA,NA,NA
+2017,before,23,Construction,9.2,A,low,151266,12,96.4,NA,NA,NA,NA,NA,NA,NA
+2017,before,31-33,Manufacturing,13.1,B,middle,207312,12,97.05,NA,NA,NA,NA,NA,NA,NA
+2017,before,41,Wholesale trade,7.9,A,low,105491,12,93.51,NA,NA,NA,NA,NA,NA,NA
+2017,before,44-45,Retail trade,19.2,B,middle,102302,12,95.44,NA,NA,NA,NA,NA,NA,NA
+2017,before,48-49,Transportation and warehousing,9.8,A,low,92585,12,95.1,NA,NA,NA,NA,NA,NA,NA
+2017,before,51,Information and cultural industries,42.3,B,high,62005,12,90.02,NA,NA,NA,NA,NA,NA,NA
+2017,before,52,Finance and insurance,40.4,C,high,134991.1,12,95.06,NA,NA,NA,NA,NA,NA,NA
+2017,before,53,Real estate and rental and leasing,18.7,B,middle,257949,12,94.97,NA,NA,NA,NA,NA,NA,NA
+2017,before,54,"Professional, scientific and technical services",32.4,B,high,119865,12,91.48,NA,NA,NA,NA,NA,NA,NA
+2017,before,56,"Administrative and support, waste management and remediation services",12.2,A,middle,56280,12,95.7,NA,NA,NA,NA,NA,NA,NA
+2017,before,62,Health care and social assistance,30,B,high,148359,12,94.83,NA,NA,NA,NA,NA,NA,NA
+2017,before,71,"Arts, entertainment and recreation",25.3,B,middle,15605,12,93.36,NA,NA,NA,NA,NA,NA,NA
+2017,before,72,Accommodation and food services,12.7,B,middle,45990,12,94.72,NA,NA,NA,NA,NA,NA,NA
+2017,before,81,Other services (except public administration),17.2,B,middle,40847,12,97.98,NA,NA,NA,NA,NA,NA,NA
+2018,before,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,40302.1,12,97.75,NA,NA,NA,NA,NA,NA,NA
+2018,before,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,109496,12,100.91,NA,NA,NA,NA,NA,NA,NA
+2018,before,23,Construction,9.2,A,low,155701,12,99.23,NA,NA,NA,NA,NA,NA,NA
+2018,before,31-33,Manufacturing,13.1,B,middle,213656,12,100.02,NA,NA,NA,NA,NA,NA,NA
+2018,before,41,Wholesale trade,7.9,A,low,108946,12,96.58,NA,NA,NA,NA,NA,NA,NA
+2018,before,44-45,Retail trade,19.2,B,middle,105050,12,98,NA,NA,NA,NA,NA,NA,NA
+2018,before,48-49,Transportation and warehousing,9.8,A,low,94345,12,96.91,NA,NA,NA,NA,NA,NA,NA
+2018,before,51,Information and cultural industries,42.3,B,high,64690,12,93.92,NA,NA,NA,NA,NA,NA,NA
+2018,before,52,Finance and insurance,40.4,C,high,138364,12,97.44,NA,NA,NA,NA,NA,NA,NA
+2018,before,53,Real estate and rental and leasing,18.7,B,middle,264432,12,97.36,NA,NA,NA,NA,NA,NA,NA
+2018,before,54,"Professional, scientific and technical services",32.4,B,high,125457,12,95.74,NA,NA,NA,NA,NA,NA,NA
+2018,before,56,"Administrative and support, waste management and remediation services",12.2,A,middle,58035,12,98.68,NA,NA,NA,NA,NA,NA,NA
+2018,before,62,Health care and social assistance,30,B,high,153280,12,97.97,NA,NA,NA,NA,NA,NA,NA
+2018,before,71,"Arts, entertainment and recreation",25.3,B,middle,15914,12,95.21,NA,NA,NA,NA,NA,NA,NA
+2018,before,72,Accommodation and food services,12.7,B,middle,47034.2,12,96.87,NA,NA,NA,NA,NA,NA,NA
+2018,before,81,Other services (except public administration),17.2,B,middle,41485,12,99.51,NA,NA,NA,NA,NA,NA,NA
+2019,before,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,41230.9,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,108512,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,23,Construction,9.2,A,low,156910,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,31-33,Manufacturing,13.1,B,middle,213615.2,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,41,Wholesale trade,7.9,A,low,112808,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,44-45,Retail trade,19.2,B,middle,107194,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,48-49,Transportation and warehousing,9.8,A,low,97356,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,51,Information and cultural industries,42.3,B,high,68879,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,52,Finance and insurance,40.4,C,high,142002,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,53,Real estate and rental and leasing,18.7,B,middle,271604,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,54,"Professional, scientific and technical services",32.4,B,high,131034,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,56,"Administrative and support, waste management and remediation services",12.2,A,middle,58809,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,62,Health care and social assistance,30,B,high,156451,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,71,"Arts, entertainment and recreation",25.3,B,middle,16715,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,72,Accommodation and food services,12.7,B,middle,48554.8,12,100,2019-12-31,0,0,0,0,0,0
+2019,before,81,Other services (except public administration),17.2,B,middle,41691,12,100,2019-12-31,0,0,0,0,0,0
+2020,before,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,41370,12,100.34,2020-12-31,0,0,0,0,0,0
+2020,before,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,99943.8,12,92.1,2020-12-31,0,0,0,0,0,0
+2020,before,23,Construction,9.2,A,low,153594,12,97.89,2020-12-31,0,0,0,0,0,0
+2020,before,31-33,Manufacturing,13.1,B,middle,195380.9,12,91.46,2020-12-31,0,0,0,0,0,0
+2020,before,41,Wholesale trade,7.9,A,low,111865,12,99.16,2020-12-31,0,0,0,0,0,0
+2020,before,44-45,Retail trade,19.2,B,middle,104018,12,97.04,2020-12-31,0,0,0,0,0,0
+2020,before,48-49,Transportation and warehousing,9.8,A,low,74098,12,76.11,2020-12-31,0,0,0,0,0,0
+2020,before,51,Information and cultural industries,42.3,B,high,67859,12,98.52,2020-12-31,0,0,0,0,0,0
+2020,before,52,Finance and insurance,40.4,C,high,146816.9,12,103.39,2020-12-31,0,0,0,0,0,0
+2020,before,53,Real estate and rental and leasing,18.7,B,middle,276051,12,101.64,2020-12-31,0,0,0,0,0,0
+2020,before,54,"Professional, scientific and technical services",32.4,B,high,129351,12,98.72,2020-12-31,0,0,0,0,0,0
+2020,before,56,"Administrative and support, waste management and remediation services",12.2,A,middle,50436,12,85.76,2020-12-31,0,0,0,0,0,0
+2020,before,62,Health care and social assistance,30,B,high,154049,12,98.46,2020-12-31,0,0,0,0,0,0
+2020,before,71,"Arts, entertainment and recreation",25.3,B,middle,10654,12,63.74,2020-12-31,0,0,0,0,0,0
+2020,before,72,Accommodation and food services,12.7,B,middle,31166.2,12,64.19,2020-12-31,0,0,0,0,0,0
+2020,before,81,Other services (except public administration),17.2,B,middle,37041,12,88.85,2020-12-31,0,0,0,0,0,0
+2021,before,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,35144,12,85.24,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,105153,12,96.9,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,23,Construction,9.2,A,low,165230,12,105.3,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,31-33,Manufacturing,13.1,B,middle,207958,12,97.35,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,41,Wholesale trade,7.9,A,low,118330,12,104.9,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,44-45,Retail trade,19.2,B,middle,110796,12,103.36,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,48-49,Transportation and warehousing,9.8,A,low,78923,12,81.07,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,51,Information and cultural industries,42.3,B,high,72259,12,104.91,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,52,Finance and insurance,40.4,C,high,158597,12,111.69,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,53,Real estate and rental and leasing,18.7,B,middle,285818,12,105.23,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,54,"Professional, scientific and technical services",32.4,B,high,143855,12,109.78,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,56,"Administrative and support, waste management and remediation services",12.2,A,middle,55562,12,94.48,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,62,Health care and social assistance,30,B,high,165180,12,105.58,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,71,"Arts, entertainment and recreation",25.3,B,middle,12709,12,76.03,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,72,Accommodation and food services,12.7,B,middle,36606,12,75.39,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2021,before,81,Other services (except public administration),17.2,B,middle,39435,12,94.59,2021-12-31,1,57,28.5,0.175,0.15,0.2
+2022,after,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,43921,12,106.52,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,109278,12,100.71,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,23,Construction,9.2,A,low,166706,12,106.24,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,31-33,Manufacturing,13.1,B,middle,211521,12,99.02,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,41,Wholesale trade,7.9,A,low,122848,12,108.9,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,44-45,Retail trade,19.2,B,middle,115874,12,108.1,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,48-49,Transportation and warehousing,9.8,A,low,92235,12,94.74,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,51,Information and cultural industries,42.3,B,high,74416,12,108.04,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,52,Finance and insurance,40.4,C,high,161992,12,114.08,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,53,Real estate and rental and leasing,18.7,B,middle,287852,12,105.98,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,54,"Professional, scientific and technical services",32.4,B,high,157085,12,119.88,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,56,"Administrative and support, waste management and remediation services",12.2,A,middle,59909,12,101.87,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,62,Health care and social assistance,30,B,high,172284,12,110.12,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,71,"Arts, entertainment and recreation",25.3,B,middle,16710,12,99.97,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,72,Accommodation and food services,12.7,B,middle,47762,12,98.37,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2022,after,81,Other services (except public administration),17.2,B,middle,42935,12,102.98,2022-12-31,2,82,69.5,0.426,0.365,0.487
+2023,after,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,42297,12,102.59,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,111153,12,102.43,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,23,Construction,9.2,A,low,166078,12,105.84,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,31-33,Manufacturing,13.1,B,middle,211365,12,98.95,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,41,Wholesale trade,7.9,A,low,122925,12,108.97,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,44-45,Retail trade,19.2,B,middle,118883,12,110.9,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,48-49,Transportation and warehousing,9.8,A,low,98356,12,101.03,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,51,Information and cultural industries,42.3,B,high,77785,12,112.93,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,52,Finance and insurance,40.4,C,high,164207,12,115.64,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,53,Real estate and rental and leasing,18.7,B,middle,293615,12,108.1,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,54,"Professional, scientific and technical services",32.4,B,high,164858,12,125.81,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,56,"Administrative and support, waste management and remediation services",12.2,A,middle,61221,12,104.1,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,62,Health care and social assistance,30,B,high,177372,12,113.37,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,71,"Arts, entertainment and recreation",25.3,B,middle,18465,12,110.47,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,72,Accommodation and food services,12.7,B,middle,50472,12,103.95,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2023,after,81,Other services (except public administration),17.2,B,middle,44794,12,107.44,2023-12-31,6,509,295.5,1.812,1.553,2.071
+2024,after,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,43432,12,105.34,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,115371,12,106.32,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,23,Construction,9.2,A,low,166101,12,105.86,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,31-33,Manufacturing,13.1,B,middle,205867,12,96.37,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,41,Wholesale trade,7.9,A,low,124479,12,110.35,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,44-45,Retail trade,19.2,B,middle,120820,12,112.71,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,48-49,Transportation and warehousing,9.8,A,low,101939,12,104.71,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,51,Information and cultural industries,42.3,B,high,79700,12,115.71,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,52,Finance and insurance,40.4,C,high,170451,12,120.03,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,53,Real estate and rental and leasing,18.7,B,middle,302264,12,111.29,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,54,"Professional, scientific and technical services",32.4,B,high,168486,12,128.58,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,56,"Administrative and support, waste management and remediation services",12.2,A,middle,61064,12,103.83,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,62,Health care and social assistance,30,B,high,184572,12,117.97,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,71,"Arts, entertainment and recreation",25.3,B,middle,18883,12,112.97,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,72,Accommodation and food services,12.7,B,middle,50945,12,104.92,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2024,after,81,Other services (except public administration),17.2,B,middle,44913,12,107.73,2024-12-31,22,2548,1528.5,9.373,8.034,10.712
+2025,after,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,46310.9,12,112.32,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,119935.4,12,110.53,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,23,Construction,9.2,A,low,169727.1,12,108.17,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,31-33,Manufacturing,13.1,B,middle,200870.8,12,94.03,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,41,Wholesale trade,7.9,A,low,126449.8,12,112.09,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,44-45,Retail trade,19.2,B,middle,124174.6,12,115.84,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,48-49,Transportation and warehousing,9.8,A,low,103460,12,106.27,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,51,Information and cultural industries,42.3,B,high,80990.8,12,117.58,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,52,Finance and insurance,40.4,C,high,177355.8,12,124.9,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,53,Real estate and rental and leasing,18.7,B,middle,307638.8,12,113.27,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,54,"Professional, scientific and technical services",32.4,B,high,168918.7,12,128.91,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,56,"Administrative and support, waste management and remediation services",12.2,A,middle,61065.6,12,103.84,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,62,Health care and social assistance,30,B,high,189314.6,12,121.01,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,71,"Arts, entertainment and recreation",25.3,B,middle,19312.5,12,115.54,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,72,Accommodation and food services,12.7,B,middle,52071.7,12,107.24,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2025,after,81,Other services (except public administration),17.2,B,middle,44668.9,12,107.14,2025-12-31,47,8623.1,5585.55,34.251,29.358,39.144
+2026,after,11,"Agriculture, forestry, fishing and hunting",4.5,A,low,45135.5,8,109.47,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,21,"Mining, quarrying, and oil and gas extraction",13.4,B,middle,122977.2,8,113.33,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,23,Construction,9.2,A,low,168922.9,8,107.66,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,31-33,Manufacturing,13.1,B,middle,199832.5,8,93.55,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,41,Wholesale trade,7.9,A,low,128417.6,8,113.84,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,44-45,Retail trade,19.2,B,middle,125895.9,8,117.45,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,48-49,Transportation and warehousing,9.8,A,low,106887.2,8,109.79,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,51,Information and cultural industries,42.3,B,high,83257.5,8,120.88,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,52,Finance and insurance,40.4,C,high,181862.4,8,128.07,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,53,Real estate and rental and leasing,18.7,B,middle,311451.6,8,114.67,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,54,"Professional, scientific and technical services",32.4,B,high,168137.5,8,128.32,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,56,"Administrative and support, waste management and remediation services",12.2,A,middle,61235.2,8,104.13,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,62,Health care and social assistance,30,B,high,192373.5,8,122.96,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,71,"Arts, entertainment and recreation",25.3,B,middle,19532.9,8,116.86,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,72,Accommodation and food services,12.7,B,middle,53244.5,8,109.66,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
+2026,after,81,Other services (except public administration),17.2,B,middle,45183.2,8,108.38,2026-11-05,76,19439.8,14031.45,86.041,73.749,98.332
